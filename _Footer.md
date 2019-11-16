@@ -1,1 +1,0 @@
-<div style="text-align: right"><a href="https://github.com/agluck3/TRPG/wiki/Customer-Requirements">Next Page</a><div>
